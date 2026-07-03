@@ -1,0 +1,66 @@
+{
+  "title": "One Minute at a Time",
+  "logline": "A student drowning in deadlines discovers a time-management app and turns chaos into control, sixty seconds at a time.",
+  "total_duration_seconds": 60,
+  "fps": 30,
+  "resolution": "1920x1080",
+  "audio_track": "One_Minute_at_a_Time.mp3",
+  "audio_trim": {"start": 0, "end": 60},
+  "scenes": [
+    {
+      "id": 1,
+      "name": "Problem",
+      "start": 0,
+      "end": 19,
+      "synced_lyric_section": "Verse 1 (opening lines)",
+      "mood": "overwhelmed, chaotic, red/coral palette",
+      "visual_beats": [
+        "Calendar grid fills with overlapping red blocks",
+        "Clock spins faster than normal",
+        "Sticky notes fly in and pile up messily",
+        "Notification bubbles multiply",
+        "Character avatar shakes with growing stress"
+      ],
+      "on_screen_text": "יום עמוס. אין זמן לכלום.",
+      "text_in": 3.0,
+      "text_out": 8.0
+    },
+    {
+      "id": 2,
+      "name": "Discovery",
+      "start": 19,
+      "end": 42,
+      "synced_lyric_section": "Verse 1 close -> Chorus lead-in",
+      "mood": "turning point, palette shifts from coral to calm blue",
+      "visual_beats": [
+        "Phone appears, character taps a time-management app icon",
+        "App opens: task list slides in item by item",
+        "Chaotic sticky notes morph into organized calendar blocks",
+        "Character posture straightens, stress shake settles"
+      ],
+      "on_screen_text": "הוא מתחיל להשתמש באפליקציה לניהול זמן",
+      "text_in": 21.0,
+      "text_out": 27.0
+    },
+    {
+      "id": 3,
+      "name": "Resolution",
+      "start": 42,
+      "end": 60,
+      "synced_lyric_section": "Chorus (\"Every minute matters now...\")",
+      "mood": "calm, bright, confident - blue/gold palette",
+      "visual_beats": [
+        "Fully organized calendar, color-coded blocks in neat rows",
+        "Checkmarks pop in rhythm with the beat",
+        "Character stands tall, smiling",
+        "Soft confetti drifts in background",
+        "Fade to brand color at the very end"
+      ],
+      "on_screen_text": "וכל דבר... מצא את הזמן שלו.",
+      "text_in": 45.0,
+      "text_out": 51.0,
+      "closing_tagline": "דקה בכל פעם.",
+      "tagline_in": 55.0
+    }
+  ]
+}
